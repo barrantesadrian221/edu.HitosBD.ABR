@@ -23,7 +23,7 @@ public class HitosBD extends JFrame {
 	private JButton botonEnvio; 
     private JTextField textField;
     private JTextField textField_1;
-    private int intentos = 3; // Fuera del método para que "recuerde" los fallos
+    private int intentos = 3;
     private final int MAX_INT = 0;
 
 	/**
@@ -54,7 +54,7 @@ public class HitosBD extends JFrame {
 		contentPane.setLayout(null);
 		
 		textField = new JTextField();
-		textField.setBounds(171, 79, 86, 20);
+		textField.setBounds(168, 70, 86, 20);
 		contentPane.add(textField);
 		textField.setColumns(10);
 		
@@ -78,11 +78,12 @@ public class HitosBD extends JFrame {
 		contentPane.add(lblNewLabel);
 		
 		JLabel lblNewLabel_1 = new JLabel("USUARIO");
-		lblNewLabel_1.setBounds(101, 81, 60, 17);
+		lblNewLabel_1.setFont(new Font("Tahoma", Font.PLAIN, 12));
+		lblNewLabel_1.setBounds(101, 70, 60, 18);
 		contentPane.add(lblNewLabel_1);
 		
 		JLabel lblNewLabel_1_1 = new JLabel("CONTRASEÑA");
-		lblNewLabel_1_1.setBounds(90, 127, 68, 17);
+		lblNewLabel_1_1.setBounds(93, 127, 95, 17);
 		contentPane.add(lblNewLabel_1_1);
 
 	}
@@ -126,7 +127,7 @@ ConexionBD db = new ConexionBD();
             
             
             
-            Hitos2 principal = new Hitos2();
+            HitosBD2 principal = new HitosBD2(user, horaTexto);
             principal.setVisible(true);
             this.dispose();
             
