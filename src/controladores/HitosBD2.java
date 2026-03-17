@@ -1,6 +1,6 @@
 
 /*
- *AVISO: HITO 4 daba problemas consatntemente y ha sido solucionado con la inteligencia artificial (puede que haya modificado más parte de codigo a su forma sin yo darme cuenta) 
+ *AVISO: HITO 4 daba problemas constantemente y ha sido solucionado con la inteligencia artificial (puede que haya modificado más parte de codigo a su forma sin yo darme cuenta) 
  */
 
 package controladores;
